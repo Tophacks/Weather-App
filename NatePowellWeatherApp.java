@@ -6,7 +6,7 @@ package nate.powell.weatherapp;
 
 /**
  *
- * @author lorna
+ * @author Nate
  */
 public class NatePowellWeatherApp {
 
